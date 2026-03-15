@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 
 # ==========================================
-MY_URL = "https://あなたのRenderのURL.onrender.com"
+MY_URL = "https://ctflagr.onrender.com"
 TARGET_URL = "http://web:3000"
 CHARSET = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_}"
 KNOWN_FLAG = "tkbctf{"
